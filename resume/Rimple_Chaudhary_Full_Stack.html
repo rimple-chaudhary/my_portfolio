@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Rimple Chaudhary | Full-Stack Software Engineer</title>
+		<style>
+			/*
+			 * One-page A4 résumé. Rules that keep it ATS-safe (see CLAUDE.md):
+			 * - Single column, no tables, no semantic <header>/<footer> around contact details.
+			 * - Arial / Liberation Sans only.
+			 * - Plain ASCII punctuation: "-" in date ranges, "|" as separator, straight quotes.
+			 * - Bullets are a real "•" character in the text, not a CSS list marker, so
+			 *   parsers keep each wrapped bullet as one bullet.
+			 * - Section headings are bold capitals; each role has a bold title + date line,
+			 *   then a bold company line.
+			 */
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+				font-size: 10pt;
+				line-height: 1.26;
+				color: #1a1a1a;
+				background: #fff;
+			}
+
+			h1 {
+				font-size: 19pt;
+				font-weight: 700;
+				line-height: 1.1;
+			}
+
+			.headline {
+				font-size: 10.5pt;
+				font-weight: 700;
+				color: #444;
+				margin-top: 3px;
+			}
+
+			.contact {
+				margin-top: 5px;
+				font-size: 9.5pt;
+				color: #444;
+			}
+
+			.contact a {
+				color: #444;
+				text-decoration: none;
+			}
+
+			h2 {
+				font-size: 10pt;
+				font-weight: 700;
+				letter-spacing: 0.04em;
+				border-bottom: 1px solid #999;
+				padding-bottom: 2px;
+				margin: 9px 0 4px;
+			}
+
+			p.summary {
+				margin-top: 1px;
+			}
+
+			.skills div {
+				margin-bottom: 2px;
+			}
+
+			.entry {
+				margin-bottom: 12px;
+			}
+
+			.entry:last-child {
+				margin-bottom: 0;
+			}
+
+			.line {
+				display: flex;
+				justify-content: space-between;
+				align-items: baseline;
+				gap: 12px;
+			}
+
+			.title {
+				font-weight: 700;
+			}
+
+			.when {
+				font-size: 9.5pt;
+				color: #444;
+				white-space: nowrap;
+			}
+
+			.company {
+				font-size: 9.5pt;
+				color: #444;
+				margin-top: 1px;
+			}
+
+			.company b {
+				color: #1a1a1a;
+			}
+
+			ul {
+				list-style: none;
+				margin-top: 3px;
+			}
+
+			li {
+				padding-left: 11px;
+				text-indent: -11px;
+				margin-bottom: 2px;
+				break-inside: avoid;
+			}
+
+			li .dot {
+				display: inline-block;
+				width: 11px;
+				text-indent: 0;
+			}
+
+			.edu .entry {
+				margin-bottom: 3px;
+			}
+
+			a {
+				color: inherit;
+			}
+
+			@page {
+				size: A4;
+				margin: 0.42in 0.55in;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Rimple Chaudhary</h1>
+		<div class="headline">Full-Stack Software Engineer | React, Next.js, TypeScript, Node.js</div>
+		<div class="contact">
+			Mohali, India | <a href="tel:+918894319767">+91 8894319767</a> |
+			<a href="mailto:rimplechaudhary1@gmail.com">rimplechaudhary1@gmail.com</a><br />
+			<a href="https://www.linkedin.com/in/rimplechaudhary/">linkedin.com/in/rimplechaudhary</a> |
+			<a href="https://github.com/rimple-chaudhary">github.com/rimple-chaudhary</a> |
+			<a href="https://www.rimple-chaudhary.dev/">rimple-chaudhary.dev</a>
+		</div>
+
+		<h2>SUMMARY</h2>
+		<p class="summary">
+			Full-Stack Software Engineer with 3+ years building customer-facing platforms for EMAAR India and Max Life Insurance in
+			React, Next.js and TypeScript, with Node.js, Express and MongoDB behind them. Built Aadhaar verification through DigiLocker,
+			a headless CMS end to end and an AI chatbot; mentored two junior developers.
+		</p>
+
+		<h2>SKILLS</h2>
+		<div class="skills">
+			<div><b>Frontend:</b> React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, SWR, Tailwind CSS, Ant Design, HTML5, CSS3</div>
+			<div><b>Backend:</b> Node.js, Express, REST APIs, MongoDB / Mongoose, MySQL, JWT, NextAuth, Zod, WebSockets</div>
+			<div><b>Cloud &amp; CMS:</b> AWS (S3, Secrets Manager), Vercel, CI/CD, Strapi, headless CMS</div>
+			<div><b>Testing &amp; Tools:</b> Jest, React Testing Library, Git, Vite, Webpack, ESLint, Figma</div>
+			<div><b>AI &amp; Automation:</b> n8n, Gemini API, Pinecone (RAG), LangChain, LangGraph</div>
+		</div>
+
+		<h2>WORK EXPERIENCE</h2>
+
+		<div class="entry">
+			<div class="line"><span class="title">Senior Software Engineer</span><span class="when">Mar 2026 - Oct 2026</span></div>
+			<div class="company"><b>Technogetic Pvt. Ltd.</b> | Mohali, India</div>
+			<ul>
+				<li><span class="dot">•</span><b>TechEx:</b> Built an agency site and a custom headless CMS (no CMS vendor) end to end in Next.js 14, TypeScript and MongoDB: NextAuth role-based access, draft previews, presigned S3-compatible uploads.</li>
+				<li><span class="dot">•</span><b>TechEx:</b> Raised Lighthouse performance from 60 to 93 with React Server Components, optimised images and no render-blocking resources. Live: <a href="https://shopify-agency-site.vercel.app/">shopify-agency-site.vercel.app</a></li>
+				<li><span class="dot">•</span><b>EMAAR India:</b> Mentored two junior developers and ran code reviews on their pull requests, keeping TypeScript types, component structure and data-fetching patterns consistent across the customer portal.</li>
+				<li><span class="dot">•</span>Delivered an n8n chatbot for an astrology client on Gemini, Pinecone RAG and MongoDB memory that answers visitors in English and Hinglish and routes qualified leads to the client's CRM.</li>
+				<li><span class="dot">•</span>Wrote Jest and React Testing Library tests, shipped Next.js apps to Vercel via CI/CD and fixed production issues.</li>
+			</ul>
+		</div>
+
+		<div class="entry">
+			<div class="line"><span class="title">Junior Software Developer</span><span class="when">Nov 2023 - Feb 2026</span></div>
+			<div class="company"><b>Technogetic Pvt. Ltd.</b> | Mohali, India</div>
+			<ul>
+				<li><span class="dot">•</span>Developed customer portals and dashboards in React, Next.js and TypeScript for 10,000+ end users, and cut page load time by 40% with React.lazy code splitting and SWR caching (Lighthouse 90+).</li>
+				<li><span class="dot">•</span><b>EMAAR India:</b> Built Node.js and Express REST APIs with JWT auth for a multi-step DigiLocker Aadhaar verification flow (500+ verifications a month), with credentials in AWS Secrets Manager.</li>
+				<li><span class="dot">•</span><b>EMAAR India:</b> Added secure document upload and access through time-limited S3 pre-signed URLs for 1,000+ document uploads a month, and cut redundant network requests by 30% with React Query caching.</li>
+				<li><span class="dot">•</span><b>EMAAR India:</b> Redesigned the No Objection Certificate journey and its form validation, lifting completion by 25%.</li>
+				<li><span class="dot">•</span><b>Max Life Insurance (now Axis Max Life):</b> Created Redux policyholder dashboards for 12+ policy types and 4 user roles, 15+ shared components, and a Strapi integration so marketing updates 50+ pages without developers.</li>
+				<li><span class="dot">•</span>Named Employee of the Year 2024.</li>
+			</ul>
+		</div>
+
+		<div class="entry">
+			<div class="line"><span class="title">Software Developer Intern</span><span class="when">Apr 2023 - Oct 2023</span></div>
+			<div class="company"><b>Innow8 Apps</b> | Mohali, India</div>
+			<ul>
+				<li><span class="dot">•</span><b>TaxZap:</b> Implemented 15+ responsive React and Redux components for a 10-step tax filing workflow, and integrated payment, analytics and notification APIs.</li>
+				<li><span class="dot">•</span><b>TaxZap:</b> Added real-time dashboard modules over WebSockets, reducing data refresh latency by 50%.</li>
+			</ul>
+		</div>
+
+		<h2>EDUCATION</h2>
+		<div class="edu">
+			<div class="entry">
+				<div class="line"><span class="title">Master of Engineering (M.E.)</span><span class="when">2021</span></div>
+				<div class="company">Panjab University, Chandigarh</div>
+			</div>
+			<div class="entry">
+				<div class="line"><span class="title">Bachelor of Technology (B.Tech)</span><span class="when">2018</span></div>
+				<div class="company">Jaypee University of Information Technology, Waknaghat</div>
+			</div>
+		</div>
+
+		<h2>CERTIFICATIONS AND LANGUAGES</h2>
+		<div>LangChain Academy, Jun 2026: Quickstart courses in LangChain Essentials and LangGraph Essentials (TypeScript)</div>
+		<div>Languages: English (professional), Hindi (native), Punjabi (native)</div>
+	</body>
+</html>
