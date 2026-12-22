@@ -4,7 +4,8 @@
     { "source": "/experience", "destination": "/#experience", "permanent": true },
     { "source": "/projects", "destination": "/#projects", "permanent": true },
     { "source": "/contact", "destination": "/#contact", "permanent": true },
-    { "source": "/education", "destination": "/#education", "permanent": true }
+    { "source": "/education", "destination": "/#education", "permanent": true },
+    { "source": "/files/resume.pdf", "destination": "/files/Rimple_Chaudhary_Resume.pdf", "permanent": true }
   ],
   "headers": [
     {
