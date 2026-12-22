@@ -108,7 +108,7 @@ export const experience = [
     period: "Mar 2026 – Oct 2026",
     clients: ["TechEx", "EMAAR India"],
     points: [
-      "Built the TechEx agency site and a custom headless CMS end to end in Next.js 14, TypeScript and MongoDB, with no CMS vendor: NextAuth role-based access, draft previews in the live template and presigned uploads to S3-compatible storage.",
+      "Built the TechEx agency site and a custom headless CMS end to end in Next.js 14, TypeScript and MongoDB, with no CMS vendor: NextAuth sign-in, draft previews in the live template and presigned uploads to S3-compatible storage.",
       "Raised the TechEx Lighthouse performance score from 60 to 93 with React Server Components, optimised images and no render-blocking resources.",
       "Mentored two junior developers on the EMAAR India portal and ran code reviews on their pull requests, keeping TypeScript types, component structure and data-fetching patterns consistent across the codebase.",
       "Delivered an n8n chatbot for an astrology client on Gemini, Pinecone RAG and MongoDB memory that answers visitors in English and Hinglish and routes qualified leads to the client's CRM.",
@@ -149,17 +149,17 @@ export const projects = [
     period: "Sep 2026 – Oct 2026",
     featured: true,
     context:
-      "Agency site with a custom content platform behind it, designed and built end to end so the content team can publish pages, case studies and media without a third-party CMS vendor.",
-    stack: ["Next.js 14", "TypeScript", "MongoDB", "Mongoose", "NextAuth", "Zod", "AWS S3", "Vercel"],
+      "Agency site with a custom content platform behind it, designed and built end to end so the content team can publish pages, case studies and media without a third-party CMS vendor. The client has since redesigned its live site, so the link is a demo of the version I built.",
+    stack: ["Next.js 14", "TypeScript", "MongoDB", "Mongoose", "NextAuth", "Zod", "DigitalOcean Spaces", "Vercel"],
     points: [
       "Designed and built the platform end to end, including a custom headless CMS with Mongoose schemas for pages, case studies and media behind Next.js API routes, removing the need for a third-party CMS vendor.",
       "Separated editing from delivery: editors preview drafts in the production template, while the public site uses static generation with incremental revalidation, staying fast without manual rebuilds.",
-      "Designed the access-control model: NextAuth sessions with role-based permissions on all CMS API routes.",
+      "Secured the CMS with NextAuth: every admin API route requires a signed-in session, and repeated failed sign-ins are slowed down.",
       "Built a media library with presigned uploads, so files go straight from the browser to S3-compatible storage without passing through the application server.",
       "Improved the Lighthouse performance score from 60 to 93 by optimising image delivery, eliminating render-blocking resources and reducing client-side JavaScript through React Server Components.",
     ],
     outcomes: ["Lighthouse 60 → 93", "No CMS vendor", "Draft preview in production template"],
-    link: { href: "https://shopify-agency-site.vercel.app/", label: "Visit site" },
+    link: { href: "https://shopify-agency-site.vercel.app/", label: "View demo" },
   },
   {
     title: "EMAAR India — Customer Web Portal",
